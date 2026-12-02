@@ -1,17 +1,20 @@
 # RogueQuak · Atualizações
 
-Jogo 2D top-down roguelike. Este repositório guarda o arquivo de versão que o jogo confere ao abrir o menu e os instaladores para Windows.
+Jogo 2D top-down roguelike. Este repositório guarda o arquivo de versão que o jogo confere ao abrir o menu e os instaladores para Windows e Android.
 
 ## Baixar o jogo
 
 **[Baixar o instalador mais novo (Windows 10/11, 64 bits)](https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe)**
 
+**[Baixar para Android (APK)](https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak.apk)**
+
+- No celular, abra o APK baixado e toque em **Instalar** (se pedir, permita instalar apps dessa fonte). Instalar por cima mantém os dados.
 - Se aparecer "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo** (o instalador não tem assinatura digital).
 - Instalar uma versão nova por cima da antiga mantém os saves.
 
 ## Como o aviso de atualização funciona
 
-Ao abrir o menu, o jogo lê o arquivo [`versao.json`](versao.json). Se a versão de lá for maior que a do jogo, aparece o cartão **"Atualização disponível"** com as novidades e o botão **Baixar**.
+Ao abrir o menu, o jogo lê o arquivo [`versao.json`](versao.json). Se a versão de lá for maior que a do jogo, aparece o cartão **"Atualização disponível"**. No PC (1.1.3 ou mais nova), o botão **Atualizar** baixa e instala dentro do jogo; no celular, **Baixar APK** baixa o APK novo.
 
 ## Como lançar uma versão nova
 
