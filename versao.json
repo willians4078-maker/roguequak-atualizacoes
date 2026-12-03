@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.6",
+    "version":  "1.1.7",
     "notes":  [
-                  "Mapa mais liso: grama, terra, lajes e cinzas com menos textura",
-                  "Arte nova: pixel art gotico"
+                  "Olhar arcano vira Magia, Feixe extra no laser e Mare Cortante maior",
+                  "Animacoes novas desenhadas para as habilidades"
               ],
     "url":  "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
     "windows_url":  "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
