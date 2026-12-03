@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.7",
+    "version":  "1.1.8",
     "notes":  [
-                  "Olhar arcano vira Magia, Feixe extra no laser e Mare Cortante maior",
-                  "Animacoes novas desenhadas para as habilidades"
+                  "Cada feixe novo do laser mira um inimigo diferente",
+                  "Inclui as habilidades e animacoes da 1.1.7"
               ],
     "url":  "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
     "windows_url":  "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
