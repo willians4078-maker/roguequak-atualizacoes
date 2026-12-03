@@ -1,11 +1,11 @@
 {
-  "version": "1.1.5",
-  "notes": [
-    "Arte nova: pixel art gotico",
-    "Cartas de nivel de 3 categorias"
-  ],
-  "url": "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
-  "windows_url": "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
-  "android_url": "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak.apk",
-  "page": "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest"
+    "version":  "1.1.6",
+    "notes":  [
+                  "Mapa mais liso: grama, terra, lajes e cinzas com menos textura",
+                  "Arte nova: pixel art gotico"
+              ],
+    "url":  "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
+    "windows_url":  "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
+    "android_url":  "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak.apk",
+    "page":  "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest"
 }
