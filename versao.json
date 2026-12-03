@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.8",
+    "version":  "1.1.9",
     "notes":  [
-                  "Cada feixe novo do laser mira um inimigo diferente",
-                  "Inclui as habilidades e animacoes da 1.1.7"
+                  "Nova magia: Circulo maldito, com 3 evolucoes",
+                  "Cartas de tamanho das magias e cartas raras de personagem"
               ],
     "url":  "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
     "windows_url":  "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
