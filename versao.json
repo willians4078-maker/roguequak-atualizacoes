@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.9",
+    "version":  "1.1.10",
     "notes":  [
-                  "Nova magia: Circulo maldito, com 3 evolucoes",
-                  "Cartas de tamanho das magias e cartas raras de personagem"
+                  "Cartas de dano de armas, magias, habilidades e runas agora somam dano fixo (ex.: +2, +7) em vez de porcentagem",
+                  "Porcentagem fica para artefatos, cartas raras e bonus gerais (velocidade, chance, recarga)"
               ],
     "url":  "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
     "windows_url":  "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
