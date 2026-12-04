@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.10",
-    "notes":  [
-                  "Cartas de dano de armas, magias, habilidades e runas agora somam dano fixo (ex.: +2, +7) em vez de porcentagem",
-                  "Porcentagem fica para artefatos, cartas raras e bonus gerais (velocidade, chance, recarga)"
-              ],
-    "url":  "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
-    "windows_url":  "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
-    "android_url":  "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak.apk",
-    "page":  "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest"
+  "version": "1.1.11",
+  "notes": [
+    "Novas animações direcionais para os sete personagens.",
+    "O botão Continuar permite retomadas ilimitadas, sem invencibilidade ao voltar."
+  ],
+  "url": "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
+  "windows_url": "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
+  "android_url": "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak.apk",
+  "page": "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest"
 }
