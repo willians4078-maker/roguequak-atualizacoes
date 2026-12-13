@@ -1,8 +1,8 @@
 {
-  "version": "1.1.11",
+  "version": "1.2.0",
   "notes": [
-    "Novas animações direcionais para os sete personagens.",
-    "O botão Continuar permite retomadas ilimitadas, sem invencibilidade ao voltar."
+    "Combate automático: a arma e as habilidades disparam sozinhas.",
+    "Runas novas, as cinco magias de volta e visual sombras e cobre."
   ],
   "url": "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
   "windows_url": "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
