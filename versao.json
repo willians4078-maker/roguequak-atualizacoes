@@ -1,8 +1,8 @@
 {
-  "version": "1.3.1",
+  "version": "1.3.2",
   "notes": [
-    "As cores voltaram: as partidas não ficam mais em preto e branco.",
-    "Floresta refeita, a nova fase da Caverna e o Abrigo dos companheiros."
+    "Correções internas no código da Caverna e dos efeitos dos companheiros.",
+    "Partidas salvas na versão anterior continuam funcionando."
   ],
   "url": "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
   "windows_url": "https://github.com/willians4078-maker/roguequak-atualizacoes/releases/latest/download/RogueQuak-Instalador-x64.exe",
